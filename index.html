@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Certificate Verification</title>
+</head>
+<body style="font-family: Arial; text-align: center; margin-top: 50px;">
+  <h2>Certificate Verification</h2>
+  <input type="text" id="roll" placeholder="Enter Roll / Registration Number">
+  <button onclick="checkCertificate()">Check</button>
+  <div id="result" style="margin-top:20px;"></div>
+
+  <script>
+    function checkCertificate() {
+      const roll = document.getElementById('roll').value.trim();
+      let result = document.getElementById('result');
+      if (roll === "12345") {
+        result.innerHTML = '<a href="certificate1.pdf" target="_blank">View Certificate 1 (PDF)</a>';
+      } else if (roll === "67890") {
+        result.innerHTML = '<a href="certificate2.pdf" target="_blank">View Certificate 2 (PDF)</a>';
+      } else {
+        result.innerHTML = 'Certificate Not Found ❌';
+      }
+    }
+  </script>
+</body>
+</html>
